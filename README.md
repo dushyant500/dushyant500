@@ -6,8 +6,8 @@
 
 Built microservices for CTBC Bank, Burgan Bank (Kuwait), and PostFinance (Switzerland). Currently at Infosys building AI-integrated banking features.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20Touch-red?logo=gmail)](mailto:your@email)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/dushyant-s-85177019b/)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20Touch-red?logo=gmail)](mailto:saxenadushyant72@gmail.com)
 
 </div>
 
@@ -59,8 +59,8 @@ Built microservices for CTBC Bank, Burgan Bank (Kuwait), and PostFinance (Switze
 
 | Platform | Link |
 |----------|------|
-| **LinkedIn** | [Connect with me]([https://linkedin.com](https://www.linkedin.com/in/dushyant-s-85177019b/)) |
-| **Email** | [Get in touch](saxenadushyant72@gmail.com) |
+| **LinkedIn** | [Connect with me](https://www.linkedin.com/in/dushyant-s-85177019b/) |
+| **Email** | [Get in touch](mailto:saxenadushyant72@gmail.com) |
 | **GitHub** | [View my repositories](https://github.com/dushyant500) |
 
 </div>
