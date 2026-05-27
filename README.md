@@ -59,8 +59,8 @@ Built microservices for CTBC Bank, Burgan Bank (Kuwait), and PostFinance (Switze
 
 | Platform | Link |
 |----------|------|
-| **LinkedIn** | [Connect with me](https://linkedin.com) |
-| **Email** | [Get in touch](mailto:your@email) |
+| **LinkedIn** | [Connect with me]([https://linkedin.com](https://www.linkedin.com/in/dushyant-s-85177019b/)) |
+| **Email** | [Get in touch](saxenadushyant72@gmail.com) |
 | **GitHub** | [View my repositories](https://github.com/dushyant500) |
 
 </div>
